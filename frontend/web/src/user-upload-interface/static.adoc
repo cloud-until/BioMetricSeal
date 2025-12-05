@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\fhe-demo\frontend\web\src\user-upload-interface\static.adoc
+// Generated at: 2025-12-10T12:28:40.548Z
